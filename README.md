@@ -26,39 +26,15 @@ This is a Next.js
 First, run the development server:
 
 npm run dev
-# or
+or
 yarn dev
-# or
-pnpm dev
-# or
-bun dev
 
 
 Open http://localhost:3000
  with your browser to see the result.
 
-You can start editing the page by modifying app/page.js. The page auto-updates as you edit the file.
 
-## Fonts and Optimization
 
-This project uses next/font
- to automatically optimize and load the Geist font, a modern font family provided by Vercel.
-
-## Learn More
-
-To learn more about Next.js, check out the following resources:
-
-Next.js Documentation
-
-Learn Next.js
-
-You can also visit the Next.js GitHub repository
- for updates and contributions.
-
-## Deployment
-
-The easiest way to deploy this application is using the Vercel Platform
-.
 
 For more information, refer to the official Next.js deployment documentation
 .
